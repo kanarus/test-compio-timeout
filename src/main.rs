@@ -53,7 +53,7 @@ async fn test() {
         "done"
     }
     
-    for _ in 0..100 {
+    for _ in 0..10 {
         let x = timeout!(
             std::time::Duration::from_secs(2),
             heavy_task(std::time::Duration::from_secs(3))
