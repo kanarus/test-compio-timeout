@@ -5,5 +5,5 @@ edition       = "2024"
 authors       = ["kanarus <kanarus786@gmail.com>"]
 
 [dependencies]
-compio = { optional = true, version = "0.16", features = ["time"] }
+compio = { optional = true, git = "https://github.com/George-Miao/compio", branch = "fix/timeout-error", features = ["time"] }
 monoio = { optional = true, version = "0.2" }
