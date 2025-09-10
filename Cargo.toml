@@ -1,0 +1,9 @@
+[package]
+name          = "test-compio-timeout"
+version       = "0.1.0"
+edition       = "2024"
+authors       = ["kanarus <kanarus786@gmail.com>"]
+
+[dependencies]
+compio = { optional = true, version = "0.16", features = ["time"] }
+monoio = { optional = true, version = "0.2" }
